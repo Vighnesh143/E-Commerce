@@ -13,6 +13,27 @@
   },
   "devDependencies": {
     "eslint-plugin-react-hooks": "^7.0.1",
+    "live-server": "^1.2.2",
     "react-scripts": "^5.0.1"
-  }
+  },
+  "name": "crescenttechnoservee",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "cd crescenttechnoservee && npm.cmd start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vighnesh143/Web_App.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vighnesh143/Web_App/issues"
+  },
+  "homepage": "https://github.com/Vighnesh143/Web_App#readme"
 }
